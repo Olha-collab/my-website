@@ -1,65 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мої улюблені книги</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f1e8;
-            color: #333;
-            margin: 30px;
-            line-height: 1.6;
-        }
-        h1, h2 {
-            text-align: center;
-            color: #5b3924;
-        }
-        hr {
-            border: 1px solid #b89b7b;
-        }
-        .books {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 25px;
-            margin: 25px 0;
-        }
-        .book {
-            width: 190px;
-            text-align: center;
-        }
-        .book img {
-            width: 160px;
-            height: 240px;
-            object-fit: contain;
-            background: white;
-            border: 1px solid #ddd;
-            padding: 5px;
-        }
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            background: white;
-        }
-        th, td {
-            border: 1px solid #9b8064;
-            padding: 10px;
-            text-align: left;
-        }
-        th {
-            background: #e4d3bd;
-        }
-    </style>
 </head>
 <body>
-    <h1>Мої улюблені книги</h1>
+
+    <h1 align="center">Мої улюблені книги</h1>
     <hr>
 
     <h2>Книги, які мені подобаються</h2>
-    <p>Я люблю читати книги, тому що вони допомагають <i>відкривати нові світи</i>,
-    дізнаватися цікаве та розвивати <b>уяву</b>.</p>
+
+    <p>
+        Я люблю читати книги, тому що вони допомагають
+        <i>відкривати нові світи</i> та розвивати <b>уяву</b>.
+    </p>
 
     <ol>
         <li>Володар перснів — Дж. Р. Р. Толкін</li>
@@ -67,26 +23,24 @@
         <li>1984 — Джордж Орвелл</li>
     </ol>
 
-    <div class="books">
-        <div class="book">
-            <img src="https://covers.openlibrary.org/b/isbn/9780261103573-L.jpg"
-                 alt="Обкладинка книги Володар перснів" />
-            <p><b>Володар перснів</b><br>Дж. Р. Р. Толкін</p>
-        </div>
-        <div class="book">
-            <img src="https://covers.openlibrary.org/b/isbn/9780747532699-L.jpg"
-                 alt="Обкладинка книги Гаррі Поттер і філософський камінь" />
-            <p><b>Гаррі Поттер і філософський камінь</b><br>Дж. К. Ролінг</p>
-        </div>
-        <div class="book">
-            <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
-                 alt="Обкладинка книги 1984" />
-            <p><b>1984</b><br>Джордж Орвелл</p>
-        </div>
-    </div>
+    <h2>Обкладинки моїх улюблених книг</h2>
+
+    <h3>Володар перснів</h3>
+    <img src="https://covers.openlibrary.org/b/isbn/9780261103573-L.jpg"
+         alt="Володар перснів" width="200">
+
+    <h3>Гаррі Поттер і філософський камінь</h3>
+    <img src="https://covers.openlibrary.org/b/isbn/9780747532699-L.jpg"
+         alt="Гаррі Поттер" width="200">
+
+    <h3>1984</h3>
+    <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
+         alt="1984" width="200">
 
     <hr>
+
     <h2>Жанри, які мені подобаються</h2>
+
     <ul>
         <li>Фентезі</li>
         <li>Наукова фантастика</li>
@@ -94,7 +48,8 @@
     </ul>
 
     <h2>Інформація про книги</h2>
-    <table>
+
+    <table border="1">
         <tr>
             <th>Назва книги</th>
             <th>Автор</th>
@@ -117,6 +72,6 @@
         </tr>
     </table>
 
-    <p>Обкладинки завантажуються з каталогу Open Library.</p>
 </body>
 </html>
+
